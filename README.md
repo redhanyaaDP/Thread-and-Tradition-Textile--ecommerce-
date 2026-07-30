@@ -83,6 +83,6 @@ http://127.0.0.1:8000/
 B.Tech Computer Science and Engineering (Bioinformatics)
 
 ## 📄 License
-This project is created for educational and portfolio purposes.
+
 
 This project is created for educational and portfolio purposes.
